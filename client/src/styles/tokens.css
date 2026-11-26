@@ -1,0 +1,15 @@
+:root {
+  --teal: #667b63;
+  --teal-dark: #4c6149;
+  --teal-pale: #edf2e8;
+  --yellow: #ead8c7;
+  --ink: #292e28;
+  --muted: #6d7569;
+  --line: #e1e4dc;
+  --surface: #ffffff;
+  --background: #faf9f5;
+  --danger: #b83a3a;
+  --shadow: 0 8px 28px rgba(62, 75, 57, .10);
+  --radius: 10px;
+  --container: 1280px;
+}

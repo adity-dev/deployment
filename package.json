@@ -1,0 +1,17 @@
+{
+  "name": "jeevee-mern",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm --prefix server run seed",
+    "seed:skin-care": "npm --prefix server run seed:skin-care",
+    "seed:beauty": "npm --prefix server run seed:beauty",
+    "seed:hair-care": "npm --prefix server run seed:hair-care",
+    "dev": "concurrently -n server,client -c blue,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
